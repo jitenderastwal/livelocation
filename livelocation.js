@@ -7,7 +7,7 @@ export function getLocation() {
         const locationData = { latitude, longitude };
         // Send the location data to the server via WebSocket
         socket.emit("locationUpdate", locationData);
-      
+      } 
     )}}
 
 
